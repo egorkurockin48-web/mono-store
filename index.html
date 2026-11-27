@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MONO — минималистичная повседневная одежда. Базовые вещи, спокойные цвета и лаконичный стиль.">
+  <meta name="theme-color" content="#f7f6f3">
+  <title>MONO — одежда вне времени</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#home" aria-label="MONO — главная">MONO<span>.</span></a>
+    <nav class="nav" aria-label="Главная навигация">
+      <a href="#home">Главная</a><a href="#catalog">Каталог</a><a href="#about">О нас</a><a href="#delivery">Доставка</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="search-toggle" aria-label="Поиск">⌕</button>
+      <button class="cart-btn" id="cart-open" aria-label="Открыть корзину">Корзина <span id="cart-count">0</span></button>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Открыть меню">☰</button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <img src="assets/hero-fashion.png" alt="Модель в минималистичном образе в нейтральных оттенках">
+      <div class="hero-copy">
+        <p class="eyebrow">НОВАЯ КОЛЛЕКЦИЯ · 2026</p>
+        <h1>Меньше вещей.<br>Больше смысла.</h1>
+        <p>Одежда на каждый день — простая, удобная, твоя.</p>
+        <a class="button button-dark" href="#catalog">Смотреть коллекцию <span>↗</span></a>
+      </div>
+      <span class="hero-index">01 / 03</span>
+    </section>
+
+    <section class="intro" id="about">
+      <p class="eyebrow">ПОДХОД MONO</p>
+      <h2>Продуманные базовые вещи,<br>которые остаются с тобой.</h2>
+      <p class="intro-note">Чистые линии, спокойная палитра и комфорт в каждом движении.</p>
+    </section>
+
+    <section class="catalog section-wrap" id="catalog">
+      <div class="section-heading"><div><p class="eyebrow">ВЫБИРАЙ СВОЁ</p><h2>Избранное</h2></div><div class="filters" id="filters"><button class="filter active" data-filter="all">Все</button><button class="filter" data-filter="tops">Верх</button><button class="filter" data-filter="bottoms">Низ</button><button class="filter" data-filter="accessories">Аксессуары</button></div></div>
+      <div class="product-grid" id="product-grid"></div>
+    </section>
+
+    <section class="statement" id="delivery">
+      <p class="eyebrow">ПРОСТО И УДОБНО</p>
+      <h2>Хороший стиль<br>не требует лишнего.</h2>
+      <p>Доставка по Германии · Поддержка по электронной почте</p>
+      <a href="mailto:hello@mono-store.example" class="text-link">Связаться с нами ↗</a>
+    </section>
+  </main>
+  <footer class="footer"><a class="logo" href="#home">MONO<span>.</span></a><p>© 2026 MONO. Демонстрационный магазин.</p><div><a href="#delivery">Доставка</a><a href="mailto:hello@mono-store.example">Контакты</a></div></footer>
+
+  <div class="overlay" id="cart-overlay" aria-hidden="true">
+    <aside class="cart-panel" role="dialog" aria-modal="true" aria-label="Корзина">
+      <div class="cart-head"><h2>Твоя корзина</h2><button class="close-btn" id="cart-close" aria-label="Закрыть">×</button></div>
+      <div id="cart-items" class="cart-items"><p class="empty-cart">Пока здесь пусто.</p></div>
+      <div class="cart-bottom"><div class="total-row"><span>Итого</span><strong id="cart-total">0 €</strong></div><button class="button button-dark checkout" id="checkout">Оформить заказ</button><p class="cart-hint">Демонстрационная корзина: онлайн-оплата пока не подключена.</p></div>
+    </aside>
+  </div>
+  <div class="search-bar" id="search-bar"><input id="search-input" type="search" placeholder="Найти товар…" aria-label="Поиск товара"><button id="search-close" aria-label="Закрыть поиск">×</button></div>
+  <script src="script.js"></script>
+</body>
+</html>
